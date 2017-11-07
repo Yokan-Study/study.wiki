@@ -1,2 +1,2 @@
 # [Home](/home)
-* [Members](/members)
+* [Members](https://github.com/Yokan-Study/study/wiki/Members)
