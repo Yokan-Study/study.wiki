@@ -1,2 +1,2 @@
-# [Home](#home)
-* [Members](#members)
+# [Home](/home)
+* [Members](/members)
