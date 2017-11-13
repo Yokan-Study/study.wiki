@@ -60,3 +60,39 @@ $ git clone https://github.com/jlord/patchwork.git
 ```bash
 $ git clone https://github.com/SangHakLee/patchwork.git
 ```
+
+## Branched Aren't Just For Birds
+
+### 브랜치(branch) 생성하기
+
+브랜치 이름은 `add-SangHakLee`로 한다.
+```bash
+$ git branch add-SangHakLee
+```
+
+**Tips**
+> 이전에 브랜치 생성은 `git checkout -b new-branch`로 했었다.
+> 이 경우는 -b 뒤에 나온 브랜치를 생성하고 해당 브랜치로 이동하는 명령이다.
+> 즉  `git branch new-branch && git chechout new-branch`와 같다
+
+**브랜치 삭제 명령**
+```bash
+$ git branch -d <branch-name>
+```
+
+### 새 파일 생성하기
+
+**Create file:**
+```bash
+$ vi add-SangHakLee.txt
+```
+
+**Create folder `contributors`:**
+```bash
+$ mkdir contributors
+```
+
+**Move `add-SangHakLee.txt` to `contributors/add-SangHakLee.txt`:**
+```bash
+$ mv add-SangHakLee.txt contributors/add-SangHakLee.txt
+```
