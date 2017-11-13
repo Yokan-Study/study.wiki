@@ -96,3 +96,107 @@ $ mkdir contributors
 ```bash
 $ mv add-SangHakLee.txt contributors/add-SangHakLee.txt
 ```
+
+## It's A Small World
+
+### 안녕, Repo Robot!
+![image](https://user-images.githubusercontent.com/9030565/32730186-9a8d390a-c8c9-11e7-90ce-b45fbaeb7c53.png)
+
+## Pull Never Out Of Date
+
+### Reporobot 이 무엇을 했을까요?
+```bash
+$ git pull origin add-SangHakLee
+```
+
+**Output:**
+```bash
+From https://github.com/SangHakLee/patchwork
+ * branch            add-SangHakLee -> FETCH_HEAD
+   3c2ae05..e2e4574  add-SangHakLee -> origin/add-SangHakLee
+Updating 3c2ae05..e2e4574
+Fast-forward
+ contributors/add-SangHakLee.txt | 12 +++++++++++-
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+```
+
+## Requesting Yoi Pull Please
+
+### 풀 리퀘스트(pull request) 생성
+
+**PR:**
+
+![image](https://user-images.githubusercontent.com/9030565/32730650-215e94e6-c8cb-11e7-9658-6bbd5f863fc5.png)
+
+**Checking Commits:**
+
+![image](https://user-images.githubusercontent.com/9030565/32730772-71c28456-c8cb-11e7-9b7a-327f1c0a17c1.png)
+
+**Accepted:**
+
+![image](https://user-images.githubusercontent.com/9030565/32730809-8f5eb19c-c8cb-11e7-9270-21a475b0186a.png)
+
+## Merge Tada
+
+### 로컬(local)에서 머지(merge) 하기
+
+#### git merge <브랜치이름>
+```bash
+$ git merge add-SangHakLee
+```
+
+**Output:**
+```bash
+Updating ee6bf0c..e2e4574
+Fast-forward
+ contributors/add-SangHakLee.txt | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+ create mode 100644 contributors/add-SangHakLee.txt
+```
+
+#### git branch -d <브랜치이름>
+```bash
+$ git branch -d add-SangHakLee
+```
+
+**Output:**
+```bash
+Deleted branch add-SangHakLee (was e2e4574).
+```
+
+#### git push <리모트이름> --delete <브랜치이름>
+```bash
+$ git push origin  --delete add-SangHakLee
+```
+
+**Output:**
+```bash
+To https://github.com/SangHakLee/patchwork.git
+ - [deleted]         add-SangHakLee
+```
+
+### 업스트림(upstream)으로부터 풀(pull)해오기
+
+#### git pull upstream gh-pages
+```bash
+$ git pull upstream gh-pages
+```
+
+**Output:**
+```bash
+remote: Counting objects: 24, done.
+remote: Compressing objects: 100% (19/19), done.
+remote: Total 24 (delta 11), reused 6 (delta 2), pack-reused 0
+Unpacking objects: 100% (24/24), done.
+From https://github.com/jlord/patchwork
+ * branch            gh-pages   -> FETCH_HEAD
+ * [new branch]      gh-pages   -> upstream/gh-pages
+Updating e2e4574..8d6cf8c
+Fast-forward
+ contributors/add-SangHakLee.txt | 11 -----------
+ index.html                      | 26 +++++++++++++-------------
+ 2 files changed, 13 insertions(+), 24 deletions(-)
+ delete mode 100644 contributors/add-SangHakLee.txt
+```
+
+**[Done!](http://jlord.us/patchwork/)**
